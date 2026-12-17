@@ -2434,3 +2434,82 @@ button { font: inherit; }
     color: var(--body-2);
   }
 }
+
+/* ============================================================
+   2026-12-18 — 후기 페이지 블로그형 개편
+   (후기 한 편 = 증상 · 열어 보니 · 어떻게 · 작업 후 네 단락)
+   ============================================================ */
+
+.story-list { display: grid; gap: 26px; }
+
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+.story:hover { border-color: var(--blue-line); box-shadow: var(--shadow); }
+
+.story .story-media { background: var(--gray-100); gap: 2px; align-content: start; }
+.story .story-media .shot { display: block; width: 100%; padding: 0; border: 0; background: var(--gray-100); cursor: zoom-in; align-self: start; }
+.story .story-media .shot img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+.story .story-media .shot .zoom-ico { opacity: 1; }
+
+.story-body { display: flex; flex-direction: column; gap: 14px; padding: 26px 30px 28px; }
+.story-meta { margin: 0; font-size: 12.5px; font-weight: 600; color: var(--blue-deep); letter-spacing: .01em; }
+.story-body h3 {
+  margin: 0;
+  font-size: clamp(19px, 1.9vw, 23px);
+  line-height: 1.42;
+  letter-spacing: -.035em;
+  color: var(--ink);
+}
+.story-body blockquote {
+  margin: 0;
+  padding: 13px 18px;
+  border-left: 3px solid var(--yellow);
+  background: var(--gray-50);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.66;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+
+.story-flow { margin: 2px 0 0; display: grid; gap: 13px; }
+.story-flow > div { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 14px; align-items: start; }
+.story-flow dt {
+  padding: 2px 0;
+  border-radius: 999px;
+  background: var(--sky);
+  color: var(--blue-deep);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: -.01em;
+}
+.story-flow dd { margin: 0; font-size: 15px; line-height: 1.74; color: var(--body); }
+.story-flow dd b { color: var(--ink); font-weight: 600; }
+
+.story-src { margin: 2px 0 0; font-size: 12.5px; color: var(--body-2); }
+.story-src a { color: var(--body); font-weight: 600; border-bottom: 1px solid var(--line); }
+.story-src a:hover { color: var(--blue-deep); border-color: var(--blue-line); }
+
+@media (max-width: 1000px) {
+  .story { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); }
+  .story-body { padding: 22px 24px 24px; }
+  .story-flow > div { grid-template-columns: 1fr; gap: 6px; }
+  .story-flow dt { justify-self: start; padding: 2px 12px; }
+}
+
+@media (max-width: 760px) {
+  .story { grid-template-columns: 1fr; }
+  .story-body { padding: 18px 18px 22px; gap: 12px; }
+  .story-body h3 { font-size: 19px; }
+  .story-body blockquote { font-size: 14.5px; padding: 12px 14px; }
+  .story-flow dd { font-size: 14.5px; }
+}
