@@ -68,7 +68,7 @@
 
 ## 페이지
 
-- [홈](https://manmuljjang.github.io/): 메인 배너, 대표 서비스 5종 요약, 후기·영상·칼럼 바로가기(보고, 읽고, 직접 확인하세요)
+- [홈](https://manmuljjang.github.io/): 대표 배너 1장, 시공 품목 5가지(싱크대 배수구·트랩 / 세면대 분해청소 / 냉장고 뒤 먼지 / 샤워부스 쫄대 / 전열교환기 필터), 소개·후기·영상·칼럼 페이지 바로가기, 무료상담
 - [만물짱 소개](https://manmuljjang.github.io/about.html): 대표 장승원, 3가지 약속, 5대 케어, 자재 안내, 시공 전후 6건, 4단계 진행 과정, 출장 지역, 공식 채널, FAQ
 - [실제 후기](https://manmuljjang.github.io/reviews.html): 에듀포레푸르지오 입주민 카페 후기 6편 + 원문 캡처 3장, 당근 후기
 - [시공 영상](https://manmuljjang.github.io/videos.html): 숏폼 5편 플레이어(대표 영상 — 싱크대 배수구 교체)

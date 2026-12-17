@@ -241,11 +241,19 @@
       <span></span>
     </button>
   </div>
+
+  <nav class="tabnav" aria-label="페이지 바로가기">
+    <a href="index.html" class="is-current" aria-current="page">홈</a>
+    <a href="about.html">소개</a>
+    <a href="reviews.html">후기</a>
+    <a href="videos.html">영상</a>
+    <a href="columns.html">칼럼</a>
+  </nav>
 </header>
 
 <main id="main">
-  <!-- ① 히어로 -->
-  <section class="hero" id="top">
+  <!-- ① 히어로 (컴팩트) -->
+  <section class="hero hero--compact" id="top">
     <div class="container hero-inner">
       <span class="eyebrow">경기 고양 · 파주 · 김포 출장 홈케어</span>
       <h1>
@@ -255,7 +263,6 @@
       <p class="hero-lead">
         싱크대 냄새, 세면대에 고인 물, 냉장고 뒤에서 커지는 소리, 샤워부스에 오른 곰팡이.
         <strong>보이지 않는 곳까지</strong> 한 번 방문에 정리합니다.
-        방문 전 사진 견적, 작업 전후 사진 공유.
       </p>
       <div class="hero-actions">
         <a class="btn btn--call btn--lg" href="tel:01032293791">
@@ -272,233 +279,151 @@
     </div>
   </section>
 
-  <!-- ② 공식 배너 슬라이더 -->
-  <section class="banner" data-banner aria-label="만물짱 홈케어 소식 배너" aria-roledescription="배너 슬라이더">
-    <div class="banner-shell">
-      <div class="banner-viewport">
-        <div class="banner-track">
-          <div class="banner-slide" role="group" aria-roledescription="슬라이드" aria-label="1 / 3 — 고객님 집을 내 집처럼">
-            <button class="banner-slide-open" type="button" data-zoom="banner" data-full="assets/img/banner-brand-main.jpg"
-                    data-caption="만물짱 홈케어 — 고객님 집을 내 집처럼"
-                    data-alt="만물짱 홈케어 공식 배너" aria-label="배너 크게 보기">
-              <img src="assets/img/banner-brand-main.jpg" width="1984" height="598" fetchpriority="high"
-                 alt="만물짱 홈케어 대표가 밝은 주방에서 엄지손가락을 들고 있는 공식 배너 — 고객님 집을 내 집처럼, 교체는 기본 보이지 않는 곳까지 꼼꼼하게, 고양·파주·김포 출장 서비스, 무료상담 010-3229-3791">
-              <span class="banner-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </button>
-          </div>
-          <div class="banner-slide" role="group" aria-roledescription="슬라이드" aria-label="2 / 3 — 주력 시공 안내">
-            <button class="banner-slide-open" type="button" data-zoom="banner" data-full="assets/img/banner-service-summary.jpg"
-                    data-caption="만물짱 홈케어 — 주력 시공 안내"
-                    data-alt="만물짱 홈케어 주력 시공 안내 배너" aria-label="배너 크게 보기">
-              <img src="assets/img/banner-service-summary.jpg" width="1448" height="1086" loading="lazy"
-                 alt="싱크대 올스텐 배수구 설치·교체 및 각종 홈케어 — 싱크대 배수구 교체, 세면대 분해청소, 냉장고 뒤 먼지청소, 각종 홈케어, 상담 문의 연중무휴 09:00~21:00, 010-3229-3791">
-              <span class="banner-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </button>
-          </div>
-          <div class="banner-slide" role="group" aria-roledescription="슬라이드" aria-label="3 / 3 — 우리 집, 더 깨끗하고 안심되게">
-            <button class="banner-slide-open" type="button" data-zoom="banner" data-full="assets/img/banner-care-guide.jpg"
-                    data-caption="만물짱 홈케어 — 주요 케어 서비스"
-                    data-alt="만물짱 홈케어 주요 케어 서비스 배너" aria-label="배너 크게 보기">
-              <img src="assets/img/banner-care-guide.jpg" width="1559" height="1009" loading="lazy"
-                 alt="우리 집, 더 깨끗하고 안심되게 — 4대 케어 서비스(싱크대 배수구 교체, 세면대 배수구 분해청소, 냉장고 뒤 먼지 청소, 욕실 거울 녹슨 부분 리모델링)">
-              <span class="banner-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </button>
-          </div>
-        </div>
-        <button class="banner-arrow banner-arrow--prev" type="button" data-banner-prev aria-label="이전 배너">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <button class="banner-arrow banner-arrow--next" type="button" data-banner-next aria-label="다음 배너">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
-
-      <div class="banner-foot">
-        <div class="banner-dots" role="tablist" aria-label="배너 선택">
-          <button class="banner-dot is-active" type="button" role="tab" aria-selected="true" aria-label="1번 배너 — 고객님 집을 내 집처럼"><span></span></button>
-          <button class="banner-dot" type="button" role="tab" aria-selected="false" aria-label="2번 배너 — 주력 시공 안내"><span></span></button>
-          <button class="banner-dot" type="button" role="tab" aria-selected="false" aria-label="3번 배너 — 주요 케어 서비스"><span></span></button>
-        </div>
-        <span class="banner-count"><b>1</b> / 3</span>
-        <span class="banner-hint">배너를 누르면 크게 볼 수 있어요</span>
-        <button class="banner-play" type="button" aria-pressed="false" aria-label="자동 넘김 잠시 멈춤">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
-          <span>정지</span>
-        </button>
-      </div>
+  <!-- ② 대표 배너 (공식 이미지 1장) -->
+  <section class="brandband" aria-label="만물짱 홈케어 대표 배너">
+    <div class="container">
+      <button class="brandband-media" type="button" data-zoom="banner"
+              data-full="assets/img/banner-brand-main.jpg"
+              data-caption="만물짱 홈케어 — 고객님 집을 내 집처럼"
+              data-alt="만물짱 홈케어 공식 배너" aria-label="대표 배너 크게 보기">
+        <img src="assets/img/banner-brand-main.jpg" width="1984" height="598" fetchpriority="high"
+             alt="만물짱 홈케어 대표가 밝은 주방에서 엄지손가락을 들고 있는 공식 배너 — 고객님 집을 내 집처럼, 교체는 기본 보이지 않는 곳까지 꼼꼼하게, 고양·파주·김포 출장 서비스, 무료상담 010-3229-3791">
+        <span class="zoom-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
     </div>
   </section>
 
-  <!-- ③ 핵심 수치 -->
-  <section class="facts" aria-label="만물짱 홈케어 핵심 수치">
+  <!-- ③ 시공 품목 5가지 (중간 배너 자리) -->
+  <section class="section section--items" id="items" aria-labelledby="items-title">
     <div class="container">
-      <div class="facts-inner">
-        <div class="fact" data-reveal>
-          <b><span data-count="5">0</span><em>종</em></b>
-          <span>한 번 방문에 함께 가능한 케어</span>
-        </div>
-        <div class="fact" data-reveal style="--d:80ms">
-          <b><span data-count="3">0</span><em>개 시</em></b>
-          <span>고양 · 파주 · 김포 출장</span>
-        </div>
-        <div class="fact" data-reveal style="--d:160ms">
-          <b><span data-count="6">0</span><em>건</em></b>
-          <span>실제 시공 전후 사진</span>
-        </div>
-        <div class="fact" data-reveal style="--d:240ms">
-          <b><span data-count="6">0</span><em>편</em></b>
-          <span>직접 만든 시공 영상</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ④ 대표 서비스 5종 요약 -->
-  <section class="section" id="service">
-    <div class="container">
-      <div class="head-row">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">대표 서비스 5종</span>
-          <h2>생활 속 불편함,<br>한 번 방문에 함께 해결합니다</h2>
-          <p>필요한 것만 골라 진행해도 됩니다. 자재 구분과 시공 전후 사진은 소개 페이지에 자세히 담았습니다.</p>
+      <div class="head-row head-row--tight">
+        <div class="section-head section-head--tight">
+          <span class="eyebrow">한 번 방문에 함께</span>
+          <h2 id="items-title">집에서 가장 많이 찾는 5가지</h2>
+          <p>필요한 것만 골라 맡기셔도 됩니다. 사진을 보내주시면 가능한지 먼저 말씀드립니다.</p>
         </div>
         <a class="text-link" href="about.html#care">5대 케어 자세히 보기
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
 
-      <div class="mini-grid">
-        <a class="mini" href="about.html#care" data-reveal>
-          <span class="n">01</span>
-          <h3>싱크대 배수구·트랩 교체</h3>
-          <p>플라스틱 배수통 → SUS304 올스텐 세트, 하부는 S트랩·신형 배수관. 배수관은 스텐 아님.</p>
-          <span class="go">자세히 →</span>
+      <div class="items-grid">
+        <a class="item" href="about.html#care">
+          <span class="item-photo">
+            <img src="assets/img/steel-set.jpg" width="800" height="1000" loading="lazy"
+                 alt="SUS304 올스텐 배수구 세트 — 거름망·속뚜껑·덮개">
+          </span>
+          <span class="item-body">
+            <b>싱크대 배수구·트랩</b>
+            <span>올스텐 세트 교체</span>
+          </span>
         </a>
-        <a class="mini" href="about.html#care" data-reveal style="--d:60ms">
-          <span class="n">02</span>
-          <h3>세면대 분해청소·팝업 교체</h3>
-          <p>머리카락·비누 때로 막힌 팝업과 트랩을 분해해 씻어냅니다.</p>
-          <span class="go">자세히 →</span>
+        <a class="item" href="about.html#care">
+          <span class="item-photo">
+            <img src="assets/img/frame-faucet-check.jpg" width="720" height="720" loading="lazy"
+                 alt="세면대 수전과 팝업을 점검하는 작업 장면">
+          </span>
+          <span class="item-body">
+            <b>세면대 분해청소</b>
+            <span>팝업·트랩 세척</span>
+          </span>
         </a>
-        <a class="mini" href="about.html#care" data-reveal style="--d:120ms">
-          <span class="n">03</span>
-          <h3>냉장고 기계실 먼지·소음</h3>
-          <p>응축기 코일·환기구를 분해해 청소합니다. 소리와 전기 부담이 줄어듭니다.</p>
-          <span class="go">자세히 →</span>
+        <a class="item" href="about.html#care">
+          <span class="item-photo">
+            <img src="assets/img/svc-fridge.jpg" width="800" height="533" loading="lazy"
+                 alt="냉장고 기계실 응축기 코일과 환기구 청소 후 모습">
+          </span>
+          <span class="item-body">
+            <b>냉장고 뒤 먼지</b>
+            <span>기계실 분해 청소</span>
+          </span>
         </a>
-        <a class="mini" href="about.html#care" data-reveal style="--d:180ms">
-          <span class="n">04</span>
-          <h3>샤워부스 쫄대 교체</h3>
-          <p>곰팡이 오른 쫄대와 물막이를 새 부품으로. 물 새던 자리까지 확인합니다.</p>
-          <span class="go">자세히 →</span>
+        <a class="item" href="about.html#care">
+          <span class="item-photo">
+            <img src="assets/img/svc-shower.jpg" width="800" height="533" loading="lazy"
+                 alt="샤워부스 쫄대와 물막이 교체 후 모습">
+          </span>
+          <span class="item-body">
+            <b>샤워부스 쫄대</b>
+            <span>물막이 교체</span>
+          </span>
         </a>
-        <a class="mini" href="about.html#care" data-reveal style="--d:240ms">
-          <span class="n">05</span>
-          <h3>전열교환기 필터 교체</h3>
-          <p>먼지로 막힌 필터를 규격에 맞춰 교체합니다. 환기 냄새가 신경 쓰일 때.</p>
-          <span class="go">자세히 →</span>
+        <a class="item" href="about.html#care">
+          <span class="item-photo">
+            <img src="assets/img/ba-filter-after.jpg" width="540" height="405" loading="lazy"
+                 alt="전열교환기 새 필터로 교체한 모습">
+          </span>
+          <span class="item-body">
+            <b>전열교환기 필터</b>
+            <span>규격에 맞춰 교체</span>
+          </span>
         </a>
-      </div>
-
-      <p class="note-line" style="margin-top:34px;padding-top:0;border-top:0" data-reveal>
-        욕실 거울 녹슨 부분 리모델링, 수전 교체, 음식물처리기 철거, 집안 곳곳의 작은 보수도 사진을 보내주시면 가능한지 먼저 말씀드립니다.
-      </p>
-    </div>
-  </section>
-
-  <!-- ⑤ 후기 · 영상 · 칼럼 허브 -->
-  <section class="section section--soft" id="hub">
-    <div class="container">
-      <div class="head-row">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">바로가기</span>
-          <h2>보고, 읽고, 직접 확인하세요</h2>
-          <p>실제 사진과 이웃님 후기, 직접 만든 영상, 생활 칼럼을 페이지별로 정리했습니다.</p>
-        </div>
-      </div>
-
-      <div class="hub-grid">
-        <article class="hub-card" data-reveal>
-          <div class="hub-head">
-            <span class="label">실제 후기</span>
-            <a class="more" href="reviews.html">6편 전체 →</a>
-          </div>
-          <div class="hub-body">
-            <p class="quote">“교체한지 한 달 정도 되어가는데, 정말 너무너무 대만족이에요.”</p>
-            <p class="from">에듀포레푸르지오 입주민 카페 · 2026.10.16 ·<br>
-              <a href="https://cafe.naver.com/ilsanprugioapt/70182" target="_blank" rel="noopener">원문 보기</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="hub-card" data-reveal style="--d:80ms">
-          <div class="hub-head">
-            <span class="label">시공 영상</span>
-            <a class="more" href="videos.html">5편 전체 →</a>
-          </div>
-          <a class="hub-media" href="videos.html" aria-label="시공 영상 5편 보기">
-            <img src="assets/img/shorts-sink-replace-poster.jpg" width="720" height="1280" loading="lazy"
-                 alt="새 올스텐 배수구로 물이 한 번에 빠져나가는 모습 — 싱크대 배수구 교체 영상 표지">
-          </a>
-          <div class="hub-body">
-            <h3>싱크대 배수구 교체, 냄새의 원인부터</h3>
-            <p>낡은 플라스틱 배수통을 걷어내고 올스텐 세트와 새 트랩으로. 15초로 보세요.</p>
-          </div>
-        </article>
-
-        <article class="hub-card" data-reveal style="--d:160ms">
-          <div class="hub-head">
-            <span class="label">생활 칼럼</span>
-            <a class="more" href="columns.html">전체 →</a>
-          </div>
-          <div class="hub-body">
-            <div class="hub-list">
-              <a href="articles/sink-odor-steel-drain.html">
-                <span>싱크대 · 배수구</span>
-                <b>싱크대 악취, 올스텐 배수구 세트와 S트랩 교체로 해결되는 이유</b>
-              </a>
-              <a href="articles/basin-slow-drain.html">
-                <span>욕실 · 세면대</span>
-                <b>세면대 물이 안 빠질 때, 약품보다 분해청소가 먼저인 이유</b>
-              </a>
-              <a href="articles/fridge-back-dust.html">
-                <span>주방 · 냉장고</span>
-                <b>냉장고 뒤 먼지, 왜 소음·전기세·화재 원인까지 될까?</b>
-              </a>
-            </div>
-          </div>
-        </article>
       </div>
     </div>
   </section>
 
-  <!-- ⑥ 무료상담 CTA -->
-  <section class="section section--tight" id="contact">
+  <!-- ④ 페이지 바로가기 -->
+  <section class="section section--pages" id="pages" aria-labelledby="pages-title">
     <div class="container">
-      <div class="cta" data-reveal>
-        <div>
-          <h2>고민만 하지 마시고,<br>사진 한 장만 보내주세요</h2>
-          <p>
-            싱크대 밑 사진, 세면대 아래, 냉장고 뒤, 거울 녹슨 자리 — 궁금한 곳을 찍어 문자로 보내주세요.
-            고양·파주·김포 어디든, 방문 전에 작업 내용과 금액을 먼저 안내드립니다. 상담은 무료입니다.
-          </p>
-          <p class="cta-note">상담·작업 연중무휴 09:00~21:00 · 작업 중에는 끝난 뒤 바로 연락드립니다.</p>
+      <div class="section-head center section-head--tight">
+        <span class="eyebrow">페이지 안내</span>
+        <h2 id="pages-title">궁금한 페이지로 바로 넘어가세요</h2>
+      </div>
+
+      <div class="pages-grid">
+        <a class="pg" href="about.html">
+          <span class="pg-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <b>만물짱 소개</b>
+          <span class="pg-desc">대표 인사와 3가지 약속, 5대 케어, 자재 구분, 시공 전후 6건</span>
+          <span class="pg-go">보러 가기 →</span>
+        </a>
+        <a class="pg" href="reviews.html">
+          <span class="pg-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.6l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 17l-5.2 2.7 1-5.8L3.5 9.8l5.9-.9L12 3.6z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <b>실제 후기</b>
+          <span class="pg-desc">에듀포레푸르지오 입주민 카페 후기 6편과 원문 캡처</span>
+          <span class="pg-go">보러 가기 →</span>
+        </a>
+        <a class="pg" href="videos.html">
+          <span class="pg-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor"/></svg>
+          </span>
+          <b>시공 영상</b>
+          <span class="pg-desc">직접 만든 숏폼 5편 — 배수구·물샘·냉장고·세면대</span>
+          <span class="pg-go">보러 가기 →</span>
+        </a>
+        <a class="pg" href="columns.html">
+          <span class="pg-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h11l3 3v13H5V4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+          <b>생활 칼럼</b>
+          <span class="pg-desc">싱크대 악취·세면대 막힘·냉장고 먼지, 읽고 직접 점검하기</span>
+          <span class="pg-go">보러 가기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 무료상담 -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <div class="contact-mini" data-reveal>
+        <div class="contact-copy">
+          <b>고민만 하지 마시고, 사진 한 장만 보내주세요</b>
+          <p>싱크대 밑, 세면대 아래, 냉장고 뒤, 거울 녹슨 자리 — 찍어서 문자로 보내주시면 방문 전에 작업 내용과 금액을 먼저 안내드립니다. 상담은 무료입니다.</p>
+          <span class="contact-note">상담·작업 연중무휴 09:00~21:00 · 작업 중에는 끝난 뒤 바로 연락드립니다</span>
         </div>
-        <div class="cta-actions">
-          <a class="cta-tel" href="tel:01032293791">
+        <div class="contact-actions">
+          <a class="btn btn--call btn--lg" href="tel:01032293791">
             <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h2.2c.5 0 .9.3 1 .8l.8 3c.1.4-.1.8-.4 1l-1.5 1a12 12 0 0 0 4.5 4.5l1-1.5c.2-.3.6-.5 1-.4l3 .8c.5.1.8.5.8 1V16c0 2.2-1.8 4-4 4A13 13 0 0 1 3 7c0-2.2 1.6-4 3.6-4z" fill="currentColor"/></svg>
-            <span>
-              <span>무료상담 · 문자 가능</span>
-              <b>010-3229-3791</b>
-            </span>
+            010-3229-3791
           </a>
-          <div class="cta-links">
-            <a class="btn btn--outline-light btn--sm" href="mailto:manmuljjang@gmail.com">메일 보내기</a>
-            <a class="btn btn--outline-light btn--sm" href="https://blog.naver.com/allthingbest" target="_blank" rel="noopener">네이버 블로그</a>
-            <a class="btn btn--outline-light btn--sm" href="https://www.instagram.com/manmuljjang/" target="_blank" rel="noopener">인스타그램</a>
-            <a class="btn btn--outline-light btn--sm" href="https://naver.me/5Xc195EH" target="_blank" rel="noopener">네이버 플레이스</a>
-            <a class="btn btn--outline-light btn--sm" href="https://www.daangn.com/kr/local-profile/%EB%A7%8C%EB%AC%BC%EC%A7%B1-%ED%99%88%EC%BC%80%EC%96%B4%EC%84%9C%EB%B9%84%EC%8A%A4-ntuprp1uj2hg/" target="_blank" rel="noopener">당근</a>
-          </div>
+          <a class="btn btn--ghost btn--lg" href="sms:01032293791">문자로 사진 보내기</a>
         </div>
       </div>
     </div>
