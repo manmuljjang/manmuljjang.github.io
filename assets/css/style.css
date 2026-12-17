@@ -2423,3 +2423,14 @@ button { font: inherit; }
   .items-grid .item { flex: 0 0 47%; }
   .pages-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* 모바일 품목 스트립 안내 (좌우로 넘겨 5가지 모두 보기) */
+.items-hint { display: none; }
+@media (max-width: 860px) {
+  .items-hint {
+    display: block;
+    margin-top: 2px;
+    font-size: 12.5px;
+    color: var(--body-2);
+  }
+}
